@@ -23,12 +23,13 @@ A Bash-based backup system that creates compressed, timestamped backups, verifie
 
 ### 2. System Health Monitor
 A Linux monitoring script designed to track CPU, RAM, and disk usage, identify high resource utilization, and log system health reports.
+[View Project](https://github.com/Pintcate/system-health-monitor.git)
 
 ### 3. User Management Toolkit
 A Bash-based administration tool for creating and deleting users, resetting passwords, and listing user accounts.
+[View Project](https://github.com/Pintcate/user-management-toolkit.git)
 
-### 4. Network and Security Monitor
-A Linux security monitoring project for checking open ports, monitoring failed SSH login attempts, and responding to suspicious activity.
+
 
 ## 🎯 Current Learning Goals
 
