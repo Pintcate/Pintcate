@@ -34,22 +34,22 @@ A Bash-based administration tool for creating and deleting users, resetting pass
 ### 4. Dockerized Flask Health App
 Containerized Python Flask status API with non-root user security, Docker health checks, and Docker Compose orchestration.
 
-[view Projedt](https://github.com/Pintcate/dockerized-flask-health-app.git)
+[View Project](https://github.com/Pintcate/dockerized-flask-health-app.git)
 
 ### 5. Python DevOps Monitor
 Python automation CLI for monitoring HTTP endpoint latency, auditing operational logs, and exporting structured JSON health reports.
 
-[view Project](https://github.com/Pintcate/python-devops-monitor.git)
+[View Project](https://github.com/Pintcate/python-devops-monitor.git)
 
 ### 6. Terraform Docker Nginx
 Declarative Infrastructure as Code (IaC) project using Terraform to provision and manage a containerized Nginx web server.
 
-[view Project](https://github.com/Pintcate/terraform-docker-nginx.git)
+[View Project](https://github.com/Pintcate/terraform-docker-nginx.git)
 
 ### 7. Student Management AWS-CICD
 End-to-end AWS CI/CD pipeline deploying a containerized Student Management System using GitHub, CodePipeline, CodeBuild, Amazon ECR, ECS Fargate, and CloudFormation.
 
-[view Project](https://github.com/Pintcate/student-management-aws-cicd.git)
+[View Project](https://github.com/Pintcate/student-management-aws-cicd.git)
 
 
 
