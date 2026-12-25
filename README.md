@@ -23,27 +23,33 @@ A Bash-based backup system that creates compressed, timestamped backups, verifie
 
 ### 2. System Health Monitor
 A Linux monitoring script designed to track CPU, RAM, and disk usage, identify high resource utilization, and log system health reports.
+
 [View Project](https://github.com/Pintcate/system-health-monitor.git)
 
 ### 3. User Management Toolkit
 A Bash-based administration tool for creating and deleting users, resetting passwords, and listing user accounts.
+
 [View Project](https://github.com/Pintcate/user-management-toolkit.git)
 
 ### 4. Dockerized Flask Health App
-Containerized Python Flask status API with non-root user security, Docker health checks, and Docker Compose orchestration
-[view Projedt].(https://github.com/Pintcate/dockerized-flask-health-app.git)
+Containerized Python Flask status API with non-root user security, Docker health checks, and Docker Compose orchestration.
+
+[view Projedt](https://github.com/Pintcate/dockerized-flask-health-app.git)
 
 ### 5. Python DevOps Monitor
-Python automation CLI for monitoring HTTP endpoint latency, auditing operational logs, and exporting structured JSON health reports
-[view Project].(https://github.com/Pintcate/python-devops-monitor.git)
+Python automation CLI for monitoring HTTP endpoint latency, auditing operational logs, and exporting structured JSON health reports.
+
+[view Project](https://github.com/Pintcate/python-devops-monitor.git)
 
 ### 6. Terraform Docker Nginx
-Declarative Infrastructure as Code (IaC) project using Terraform to provision and manage a containerized Nginx web server
-[view Project].(https://github.com/Pintcate/terraform-docker-nginx.git)
+Declarative Infrastructure as Code (IaC) project using Terraform to provision and manage a containerized Nginx web server.
+
+[view Project](https://github.com/Pintcate/terraform-docker-nginx.git)
 
 ### 7. Student Management AWS-CICD
 End-to-end AWS CI/CD pipeline deploying a containerized Student Management System using GitHub, CodePipeline, CodeBuild, Amazon ECR, ECS Fargate, and CloudFormation.
-[view Project].(https://github.com/Pintcate/student-management-aws-cicd.git)
+
+[view Project](https://github.com/Pintcate/student-management-aws-cicd.git)
 
 
 
